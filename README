@@ -1,5 +1,5 @@
 GAME OF LIFE
-------------
+============
 A simple tui version of Conway’s Game of Life using ncurses.
 
 Build
@@ -10,8 +10,8 @@ Run
 ---
 `make run`
 
-Controls
--------------------
+Game Controls
+-------------
 * q            quit
 * e            edit grid
 * space / p    pause or resume
